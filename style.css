@@ -1,0 +1,59 @@
+.header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding:5px;
+}
+h1{
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.subhead{
+    font-weight: 100;
+    font-size: 16px;
+    opacity: 0.7;
+    margin-top: 0;
+}
+.bold{
+    font-weight: bolder;
+    margin-bottom:0;
+    margin-top:0;
+}
+.desc{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.content{
+    padding:10px;
+     text-align:center;
+} 
+.one,.two,.three,.four{
+    display:inline-block;
+    width:200px;
+    height:auto;
+    text-align: center;
+    padding:1px;
+    border:2px black solid;
+
+}
+.orderbtn{
+    background-color: black;
+    color: white;
+    padding:5px;
+    margin-top:0;
+}
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding:10px;
+}
+table{
+    margin:auto;
+}
+#sendbtn{
+    background-color: yellow;
+    color:black;
+    padding:5px;
+    width:50%;
+}
